@@ -10,12 +10,16 @@
 	--beige-light: #d0d1cd;
 	--beige-lighter: #eff0eb;
 	--gray: #4a4a4a;
+  --white: #fff;
 
 	background-color: var(--gray);
 
 	/* d-f short fort default-font */
 	--d-f: 'Fira Code', monospace;
 	--code-f: monospace;
+
+  /* defualt border radius */
+  --border-r: 4px;
 
 }
 
@@ -47,7 +51,7 @@ body {
 	-webkit-font-smoothing: antialiased;
 	display: flex;
 	flex-direction: column;
-	color: #fff;
+	color: var(--white);
 }
 /* 6. Improve media defaults */
 img,
@@ -108,11 +112,28 @@ section {
 	flex: 1 0 auto;
 }
 
+figure {
+  border: thin var(--beige-lighter) solid;
+  border-radius: var(--border-r);
+  display: flex;
+  flex-flow: column;
+}
+
+figcaption {
+  background-color: var(--gray);
+  color: var(--white);
+  font: italic smaller sans-serif;
+  padding: 3px;
+  text-align: center;
+}
+
+/* custom classes */
+
 .message-header {
     align-items: center;
-    background-color: #5ec84d;
-    border-radius: 4px 4px 0 0;
-    color: #fff;
+    background-color: var(--greenish);
+    border-radius: var(--border-r) var(--border-r) 0 0;
+    color: var(--white);
     display: flex;
     font-weight: 700;
     justify-content: space-between;
@@ -121,8 +142,8 @@ section {
     position: relative;
 }
 .message-body {
-    border-radius: 0 0 4px 4px;
-    border: solid #dbdbdb;
+    border-radius: 0 0 var(--border-r) var(--border-r);
+    border: solid var(--beige-lighter);
     border-width: 0 1px 1px 1px;
     padding: 1.25em 1.5em;
 }
