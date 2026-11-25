@@ -18,6 +18,7 @@
 
 <style>
   footer {
+    flex-shrink: 0;
     background: var(--green);
     border-top: 2px solid var(--greenish);
   }

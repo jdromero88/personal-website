@@ -32,12 +32,12 @@
 		<figcaption>José Romero</figcaption>
 	</figure>
 	<article>
-		<div>
+		<div class="message-header">
 			<p>
-				<i class="fas fa-map-marker-alt"></i>Washington DC
+				<i class="fas fa-map-marker-alt"></i> Washington DC
 			</p>
 		</div>
-		<div>
+		<div class="message-body">
 			Willing to relocate to places that would increment my <code>happiness++</code>. Like
 			California, specially San Diego, Monterey or Santa Cruz.
 		</div>
@@ -66,3 +66,7 @@
     </ul>
   </article>
 </aside>
+
+<style>
+ 
+</style>

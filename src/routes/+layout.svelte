@@ -18,6 +18,9 @@
 		rel="stylesheet"
 	/>
 </svelte:head>
+
 <Header />
-{@render children()}
+<div class="app">
+	{@render children()}
+</div>
 <Footer />

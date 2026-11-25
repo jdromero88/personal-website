@@ -11,7 +11,12 @@
 	--beige-lighter: #eff0eb;
 	--gray: #4a4a4a;
 
-  background-color: var(--gray);
+	background-color: var(--gray);
+
+	/* d-f short fort default-font */
+	--d-f: 'Fira Code', monospace;
+	--code-f: monospace;
+
 }
 
 /* CSS starter */
@@ -31,11 +36,18 @@
 		interpolate-size: allow-keywords;
 	}
 }
+
+html {
+	font-family: 'Fira Code', monospace;
+}
 body {
 	/* 4. Increase line-height */
 	line-height: 1.5;
 	/* 5. Improve text rendering */
 	-webkit-font-smoothing: antialiased;
+	display: flex;
+	flex-direction: column;
+	color: #fff;
 }
 /* 6. Improve media defaults */
 img,
@@ -81,4 +93,36 @@ h6 {
 #root,
 #__next {
 	isolation: isolate;
+}
+
+.app {
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+code {
+	color: var(--pink);
+	font-size: 1rem;
+}
+
+section {
+	flex: 1 0 auto;
+}
+
+.message-header {
+    align-items: center;
+    background-color: #5ec84d;
+    border-radius: 4px 4px 0 0;
+    color: #fff;
+    display: flex;
+    font-weight: 700;
+    justify-content: space-between;
+    line-height: 1.25;
+    padding: .75em 1em;
+    position: relative;
+}
+.message-body {
+    border-radius: 0 0 4px 4px;
+    border: solid #dbdbdb;
+    border-width: 0 1px 1px 1px;
+    padding: 1.25em 1.5em;
 }
