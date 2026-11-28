@@ -10,7 +10,7 @@
 	--beige-light: #d0d1cd;
 	--beige-lighter: #eff0eb;
 	--gray: #4a4a4a;
-  --white: #fff;
+	--white: #fff;
 
 	background-color: var(--gray);
 
@@ -18,9 +18,8 @@
 	--d-f: 'Fira Code', monospace;
 	--code-f: monospace;
 
-  /* defualt border radius */
-  --border-r: 4px;
-
+	/* defualt border radius */
+	--border-r: 4px;
 }
 
 /* CSS starter */
@@ -100,8 +99,8 @@ h6 {
 }
 
 .app {
-  margin-inline: auto;
-  padding-inline: 1rem;
+	margin-inline: auto;
+	padding-inline: 1rem;
 }
 code {
 	color: var(--pink);
@@ -113,37 +112,67 @@ section {
 }
 
 figure {
-  border: thin var(--beige-lighter) solid;
-  border-radius: var(--border-r);
-  display: flex;
-  flex-flow: column;
+	border-radius: var(--border-r);
+	display: flex;
+	flex-flow: column;
 }
 
 figcaption {
-  background-color: var(--gray);
-  color: var(--white);
-  font: italic smaller sans-serif;
-  padding: 3px;
-  text-align: center;
+	background-color: var(--gray);
+	color: var(--white);
+	font: italic smaller sans-serif;
+	padding: 3px;
+	text-align: center;
 }
 
-/* custom classes */
+a {
+	color: var(--gray);
+	cursor: pointer;
+	text-decoration: underline;
+	text-underline-position: under;
+}
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul[role='list'],
+ol[role='list'] {
+	list-style: none;
+}
 
 .message-header {
-    align-items: center;
-    background-color: var(--greenish);
-    border-radius: var(--border-r) var(--border-r) 0 0;
-    color: var(--white);
-    display: flex;
-    font-weight: 700;
-    justify-content: space-between;
-    line-height: 1.25;
-    padding: .75em 1em;
-    position: relative;
+	align-items: center;
+	background-color: var(--greenish);
+	border-radius: var(--border-r) var(--border-r) 0 0;
+	color: var(--white);
+	display: flex;
+	font-weight: 700;
+	justify-content: space-between;
+	line-height: 1.25;
+	padding: 0.75em 1em;
+	position: relative;
 }
 .message-body {
-    border-radius: 0 0 var(--border-r) var(--border-r);
-    border: solid var(--beige-lighter);
-    border-width: 0 1px 1px 1px;
-    padding: 1.25em 1.5em;
+	border-radius: 0 0 var(--border-r) var(--border-r);
+	border: solid var(--beige-lighter);
+	border-width: 0 1px 1px 1px;
+	padding: 1.25em 1.5em;
+}
+
+@media (min-width: 1440px) {
+	.app {
+		max-width: 60dvw;
+		margin-inline: auto;
+	}
+}
+
+/* custom CSS */
+html, body {
+  height: 100%;
+}
+
+footer {
+  position: sticky;
+  top: 100dvh;
+}
+p {
+	margin-top: 1rem;
 }

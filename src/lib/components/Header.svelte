@@ -15,7 +15,7 @@
 			<li><a href={resolve('/portfolio')}>Portfolio</a></li>
 			<li><a href={resolve('/about')}>About</a></li>
 		</ul>
-		<a href={resolve('/')}>JODAROVE</a>
+		<!-- <a href={resolve('/')}>JODAROVE</a> -->
 	</div>
 </header>
 
@@ -28,10 +28,8 @@
 
 	.topbar-inner {
 		display: flex;
-		align-items: center;
-		justify-content: space-between;
+		flex-direction: column;
 		gap: 1rem;
-		max-width: 72rem;
 		margin-inline: auto;
 		padding: 0.75rem 1rem;
 
@@ -44,6 +42,7 @@
 	ul {
 		list-style-type: none;
 		display: flex;
+		flex-direction: column;
 		justify-content: center;
 		gap: 1rem;
 	}
@@ -52,4 +51,25 @@
 		color: var(--gray);
 		text-decoration: none;
 	}
+
+	@media (min-width: 640px) {
+		.topbar-inner {
+			flex-direction: row;
+			align-items: center;
+			justify-content: space-between;
+		}
+
+		ul {
+			list-style-type: none;
+			flex-direction: row;
+			justify-content: center;
+			gap: 1rem;
+		}
+	}
+
+    @media (min-width: 1440px) {
+    .topbar-inner{
+      max-width: 60dvw;
+    }
+  }
 </style>
