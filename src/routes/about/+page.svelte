@@ -1,7 +1,6 @@
 <script lang="ts">
-	import CurrentLocation from "#lib/components/CurrentLocation.svelte";
-	import FrontEnd from "#lib/components/FrontEnd.svelte";
-
+	import CurrentLocation from '#lib/components/CurrentLocation.svelte';
+	import FrontEnd from '#lib/components/FrontEnd.svelte';
 </script>
 
 <main>
@@ -37,7 +36,7 @@
 	</figure>
 </main>
 <aside>
-  <CurrentLocation />
+	<CurrentLocation />
 </aside>
 <FrontEnd />
 
@@ -65,14 +64,6 @@
 		flex-basis: auto;
 		max-width: 350px;
 	}
-
-	.cards {
-		display: grid;
-		grid-template-columns: 1fr;
-		gap: 2rem;
-		margin-block: 1rem;
-	}
-
 	@media (min-width: 640px) {
 		main {
 			flex-direction: row-reverse;
@@ -86,10 +77,6 @@
 
 		.about {
 			min-width: 0;
-		}
-
-		.cards {
-			grid-template-columns: repeat(3, 1fr);
 		}
 	}
 </style>

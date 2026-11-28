@@ -30,6 +30,9 @@
 </section>
 
 <style>
+  article > ul {
+    list-style-type: circle;
+  }
 	.cards {
 		display: grid;
 		grid-template-columns: 1fr;
