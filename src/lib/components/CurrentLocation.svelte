@@ -1,8 +1,8 @@
 	<article>
 		<div class="message-header">
-			<h2>
+			<h3>
 				<i class="fas fa-map-marker-alt"></i> Washington DC
-      </h2>
+      </h3>
 		</div>
 		<div class="message-body">
 			Willing to relocate to places that would increment my <code>happiness++</code>. Like

@@ -140,7 +140,7 @@ ol[role='list'] {
 
 .message-header {
 	align-items: center;
-	background-color: var(--greenish);
+	background-color: var(--green);
 	border-radius: var(--border-r) var(--border-r) 0 0;
 	color: var(--white);
 	display: flex;
