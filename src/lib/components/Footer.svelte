@@ -20,7 +20,7 @@
 <style>
 	footer {
 		background: var(--green);
-		border-top: 2px solid var(--greenish);
+		border-top: 2px solid var(--lemon-lime);
 	}
 
   .footer-content {

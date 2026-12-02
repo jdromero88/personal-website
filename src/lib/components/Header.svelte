@@ -23,7 +23,7 @@
 	.topbar {
 		background: var(--green);
 		color: var(--gray);
-		border-bottom: 2px solid var(--greenish);
+		border-bottom: 2px solid var(--lemon-lime);
 	}
 
 	.topbar-inner {
