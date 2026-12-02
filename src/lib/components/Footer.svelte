@@ -1,15 +1,16 @@
 <script lang="ts">
 	import SocialMedia from "#lib/components/SocialMedia.svelte";
 
-	const currentYear = new Date().getFullYear();
+  const startYear = 2020
+	const currentYear = new Date().getFullYear()
 </script>
 
 <footer>
 	<div class="footer-content">
     <SocialMedia />
 		<p>
-			<a href="https://jdromero88.github.io/personal-website/">José Romero</a> ©
-			<span class="current-year">{currentYear}.</span>
+			© <span class="current-year">{startYear}&mdash;{currentYear}</span> <a href="https://jdromero88.github.io/personal-website/">José Romero</a>.
+			
 			Developed with <a href="https://svelte.dev/" target="_blank">Svelte</a>, and
 			<i class="far fa-heart"></i>
 		</p>
