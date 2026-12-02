@@ -7,6 +7,14 @@
 		"#lib": "./src/lib/index.js",
 		"#lib/*": "./src/lib/*"
 	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/jdromero88/personal-website.git"
+	},
+	"author": {
+		"name": "José Romero",
+		"url": "https://jdromero88.github.io/personal-website/"
+	},
 	"scripts": {
 		"dev": "vite dev",
 		"build": "vite build",

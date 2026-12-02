@@ -1,5 +1,5 @@
 <script lang="ts">
-	import SocialMedia from "./SocialMedia.svelte";
+	import SocialMedia from "#lib/components/SocialMedia.svelte";
 
 	const currentYear = new Date().getFullYear();
 </script>
