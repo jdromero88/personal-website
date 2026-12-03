@@ -3,8 +3,8 @@
 :root {
 	--green: #158a02;
 	--greenish: #5ec84d;
-  --lemon-lime: #d3da32;
-  --chartreuse: #BAE303;
+	--lemon-lime: #d3da32;
+	--chartreuse: #bae303;
 	--purple: #8a4d76;
 	--pink: #ab2c41;
 	--brown: #757763;
@@ -14,9 +14,8 @@
 	--gray: #4a4a4a;
 	--white: #fff;
 
-  --link: var(--chartreuse);
+	--link: var(--chartreuse);
 	background-color: var(--gray);
-  
 
 	/* d-f short fort default-font */
 	--d-f: 'Fira Code', monospace;
@@ -142,6 +141,10 @@ ol[role='list'] {
 	list-style: none;
 }
 
+[hidden] {
+	display: none;
+}
+
 .message-header {
 	align-items: center;
 	background-color: var(--green);
@@ -169,13 +172,14 @@ ol[role='list'] {
 }
 
 /* custom CSS */
-html, body {
-  height: 100%;
+html,
+body {
+	height: 100%;
 }
 
 footer {
-  position: sticky;
-  top: 100dvh;
+	position: sticky;
+	top: 100dvh;
 }
 p {
 	margin-top: 1rem;

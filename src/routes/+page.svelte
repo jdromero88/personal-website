@@ -6,15 +6,16 @@
 
 <main>
 	<div class="about">
-
 			<h1>José Romero</h1>
 			<p>
 				Full-Stack Web Developer with a passion for creating apps that solve problems and make
 				people’s lives easier. <a
 					class="link"
+          aria-describedby="new-win-desc"
 					target="_blank"
 					rel="noopener noreferrer"
-					href="https://www.csis.org/people/jose-romero">Featured Works</a
+					href="https://www.csis.org/people/jose-romero">Featured Works <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"
+     role="img"></i></a
 				> @ CSIS
 			</p>
 			<p>
@@ -39,7 +40,7 @@
   <CurrentLocation />
 </aside>
 <FrontEnd />
-
+<p hidden id="new-win-desc">Link opens in new window.</p>
 <style>
 	main {
 		margin-top: 2rem;
