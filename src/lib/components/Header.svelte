@@ -67,9 +67,9 @@
 		}
 	}
 
-    @media (min-width: 1440px) {
-    .topbar-inner{
-      max-width: 60dvw;
-    }
-  }
+	@media (min-width: 1440px) {
+		.topbar-inner {
+			max-width: 60dvw;
+		}
+	}
 </style>

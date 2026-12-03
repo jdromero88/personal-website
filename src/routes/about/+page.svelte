@@ -24,10 +24,12 @@
 		<h2>Fun fact about me:</h2>
 		<p>
 			I was born in August 1988 under a <a
-        aria-describedby="new-win-desc"
+				aria-describedby="new-win-desc"
 				class="link"
 				href="https://en.wikipedia.org/wiki/Alfredo_Stroessner"
-				target="_blank">dictatorship<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true" role="img"></i></a
+				target="_blank"
+				>dictatorship<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true" role="img"
+				></i></a
 			>. However, it only lasted 6 more months. By February 1989 the dictator had been overthrown.
 		</p>
 	</div>
@@ -41,6 +43,7 @@
 </aside>
 <FrontEnd />
 <p hidden id="new-win-desc">Link opens in new window.</p>
+
 <style>
 	main {
 		margin-top: 2rem;
