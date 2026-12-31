@@ -29,9 +29,20 @@
 		"description": "Developed a SPA for the <a target='_blank' rel='noopener noreferrer' href='https://www.csis.org/programs/energy-security-and-climate-change-program'> Energy Security and Climate Change Program</a>.",
 		"link": "https://stateenergy.csis.org/",
 		"technologies": ["Svelte", "SASS"],
-    "image": {
-      "src": "https://raw.githubusercontent.com/CSIS-iLab/energy-database/refs/heads/main/public/TP-cover.jpg",
-      "alt": "U.S. State Actions on Climate, Energy, and Economy"
-    }
+		"image": {
+			"src": "https://raw.githubusercontent.com/CSIS-iLab/energy-database/refs/heads/main/public/TP-cover.jpg",
+			"alt": "U.S. State Actions on Climate, Energy, and Economy"
+		}
+	},
+	{
+		"slug": "china-ports-lac",
+		"title": "Evaluating the Risk of China's Port Projects in Latin America and the Caribbean",
+		"description": "A <a target='_blank' rel='noopener noreferrer' href='https://chinaportslac.csis.org/'> database</a> of Chinese-linked port projects in Latin America and the Caribbean, featuring a novel methodology to assess the relative risk each port poses to U.S. national security.",
+		"link": "https://chinaportslac.csis.org/",
+		"technologies": ["Svelte", "SASS"],
+		"image": {
+			"src": "/assets/china-ports-lac.jpg",
+			"alt": "Evaluating the Risk of China's Port Projects in Latin America and the Caribbean"
+		}
 	}
 ]
