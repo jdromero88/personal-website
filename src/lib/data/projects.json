@@ -44,5 +44,16 @@
 			"src": "/assets/china-ports-lac.jpg",
 			"alt": "Evaluating the Risk of China's Port Projects in Latin America and the Caribbean"
 		}
+	},
+	{
+		"slug": "nuclear-russia-ukraine",
+		"title": "Nuclear Signaling During the War in Ukraine",
+		"description": "A curated <a target='_blank' rel='noopener noreferrer' href='https://nuclearrussiaukraine.csis.org/'> database</a> of events illustrating the evolution of nuclear threats in the lead-up to—and throughout the first year of—the war in Ukraine, from the CSIS Project on Nuclear Issues.",
+		"link": "https://nuclearrussiaukraine.csis.org/",
+		"technologies": ["Svelte", "SASS"],
+		"image": {
+			"src": "/assets/nuclear-russia-ukraine.jpg",
+			"alt": "Nuclear Signaling During the War in Ukraine"
+		}
 	}
 ]
