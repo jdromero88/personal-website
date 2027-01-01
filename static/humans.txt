@@ -1,0 +1,5 @@
+/* Team */
+Developer: José Romero
+
+/* Site */
+Built with: SvelteKit

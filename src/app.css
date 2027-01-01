@@ -1,0 +1,186 @@
+/* Import a Google Font */
+@import url('https://fonts.googleapis.com/css?family=Fira+Code|Inconsolata&display=swap');
+:root {
+	--green: #158a02;
+	--greenish: #5ec84d;
+	--lemon-lime: #d3da32;
+	--chartreuse: #bae303;
+	--purple: #8a4d76;
+	--pink: #ab2c41;
+	--brown: #757763;
+	--blue: #3c5ce7;
+	--beige-light: #d0d1cd;
+	--beige-lighter: #eff0eb;
+	--gray: #4a4a4a;
+	--white: #fff;
+
+	--link: var(--chartreuse);
+	background-color: var(--gray);
+
+	/* d-f short fort default-font */
+	--d-f: 'Fira Code', monospace;
+	--code-f: monospace;
+
+	/* defualt border radius */
+	--border-r: 4px;
+}
+
+/* CSS starter */
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+*:not(dialog) {
+	margin: 0;
+}
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+	html {
+		interpolate-size: allow-keywords;
+	}
+}
+
+html {
+	font-family: 'Fira Code', monospace;
+}
+body {
+	/* 4. Increase line-height */
+	line-height: 1.5;
+	/* 5. Improve text rendering */
+	-webkit-font-smoothing: antialiased;
+	display: flex;
+	flex-direction: column;
+	color: var(--white);
+}
+/* 6. Improve media defaults */
+img,
+picture,
+video,
+canvas,
+svg {
+	display: block;
+	max-width: 100%;
+}
+/* 7. Inherit fonts for form controls */
+input,
+button,
+textarea,
+select {
+	font: inherit;
+}
+/* 8. Avoid text overflows */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	overflow-wrap: break-word;
+}
+/* 9. Improve line wrapping */
+p {
+	text-wrap: pretty;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	text-wrap: balance;
+}
+/*
+  10. Create a root stacking context
+*/
+#root,
+#__next {
+	isolation: isolate;
+}
+
+.app {
+	margin-inline: auto;
+	padding-inline: 1rem;
+}
+code {
+	color: var(--lemon-lime);
+	font-size: 1rem;
+}
+
+section {
+	flex: 1 0 auto;
+}
+
+figure {
+	border-radius: var(--border-r);
+	display: flex;
+	flex-flow: column;
+}
+
+figcaption {
+	background-color: var(--gray);
+	color: var(--white);
+	font: italic smaller sans-serif;
+	padding: 3px;
+	text-align: center;
+}
+
+a {
+	color: var(--gray);
+	cursor: pointer;
+	text-decoration: underline;
+	text-underline-position: under;
+}
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul[role='list'],
+ol[role='list'] {
+	list-style: none;
+}
+
+[hidden] {
+	display: none;
+}
+
+.message-header {
+	align-items: center;
+	background-color: var(--green);
+	border-radius: var(--border-r) var(--border-r) 0 0;
+	color: var(--white);
+	display: flex;
+	font-weight: 700;
+	justify-content: space-between;
+	line-height: 1.25;
+	padding: 0.75em 1em;
+	position: relative;
+}
+.message-body {
+	border-radius: 0 0 var(--border-r) var(--border-r);
+	border: solid var(--beige-lighter);
+	border-width: 0 1px 1px 1px;
+	padding: 1.25em 1.5em;
+}
+
+@media (min-width: 1440px) {
+	.app {
+		max-width: 60dvw;
+		margin-inline: auto;
+	}
+}
+
+/* custom CSS */
+html,
+body {
+	height: 100%;
+}
+
+footer {
+	position: sticky;
+	top: 100dvh;
+}
+p {
+	margin-top: 1rem;
+}
